@@ -11,6 +11,8 @@
 
 ### [Files](https://files.community/): Explore a beautiful Windows-first design. Manage all your files with increased productivity. Work across multiple folders with tabs. And so much more. (Free, Paid)
 
+### [NotchNook Windows](https://notchnook.win/): Media controls, file shortcuts, timers, notes, and coding agent status in a compact bar at the top of the screen. (48-hour trial, paid)
+
 ### [OnTopReplica](https://github.com/LorenzCK/OnTopReplica): A real-time always-on-top “replica” of a window of your choice. (Free, open-source) 
 
 ### [ShareX](https://getsharex.com/): Feature-rich screenshot and screen capture tool with support for annotations, image editing, and sharing options. (Free, Open-source)
